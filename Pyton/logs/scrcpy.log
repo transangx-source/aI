@@ -1,0 +1,11 @@
+scrcpy 5.0.1 <https://github.com/Genymobile/scrcpy>
+INFO: ADB device found:
+INFO:     -->   (usb)  7d56068                         device  RMX3700
+C:\AHOCTAP\CODE\PY\Pyton\scrcpy-server: 1 file pushed, 0 skipped. 31.0 MB/s (733930 bytes in 0.023s)
+[server] INFO: Device: [realme] realme RMX3700 (Android 16)
+INFO: Renderer: direct3d11
+INFO: Interop: d3d11va
+INFO: Video decoding: d3d11va
+INFO: Gamepad added: [2] Xbox 360 Controller
+INFO: Texture (D3D11VA): 432x960
+INFO: Texture (D3D11VA): 960x432

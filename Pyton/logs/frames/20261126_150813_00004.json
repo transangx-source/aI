@@ -1,0 +1,21 @@
+{
+  "beat": 4,
+  "latency_s": 5.19,
+  "stuck": false,
+  "source": "ai",
+  "minimap": null,
+  "plan_in": "Xoay camera trái rồi đi tiếp",
+  "action": {
+    "state": "DI_CHUYEN",
+    "thought": "Chấm vàng nằm phía trên và trái minimap",
+    "plan": "Xoay camera trái rồi đi tiếp",
+    "left_x": 0.0,
+    "left_y": 0.3,
+    "right_x": -0.6,
+    "right_y": 0.0,
+    "left_trigger": 0.0,
+    "right_trigger": 0.0,
+    "button": "NONE",
+    "duration": 0.4
+  }
+}

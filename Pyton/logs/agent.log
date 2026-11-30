@@ -1,0 +1,202 @@
+11:39:22 INFO    agent: AI backend: Ollama model qwen2.5vl:3b
+11:39:23 INFO    agent: Đã tạo tay cầm Xbox 360 ảo.
+11:39:23 INFO    scrcpy: Dùng lại cửa sổ scrcpy có sẵn 'NTE_PHONE'.
+11:39:23 INFO    agent: Cửa sổ scrcpy sẵn sàng (hwnd=1966224).
+11:39:23 INFO    agent: F8 = bật/tắt agent, F9 = thoát. Mục tiêu: Theo điểm nhiệm vụ chính trên minimap và hoàn thành nhiệm vụ
+11:39:23 INFO    agent: Bắt đầu sau 5 giây (F9 để huỷ)...
+11:39:33 INFO    agent: #1 4.9s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm nhiệm vụ trên minimap | thought: Đi theo điểm nhiệm vụ trên minimap | plan: Đi thẳng và rẽ phải đến điểm vàng
+11:39:38 INFO    agent: #2 4.9s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm nhiệm vụ trên minimap | thought: Đi theo điểm nhiệm vụ trên minimap | plan: Di theo điểm vàng trên minimap
+11:39:44 INFO    agent: #3 4.9s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:39:50 INFO    agent: #4 5.0s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:39:55 INFO    agent: #5 5.0s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:40:01 INFO    agent: #6 5.0s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:40:07 INFO    agent: #7 5.2s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:40:13 INFO    agent: #8 5.1s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:40:18 INFO    agent: #9 4.9s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:40:24 INFO    agent: #10 5.2s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:40:30 INFO    agent: #11 5.0s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:40:36 INFO    agent: #12 5.1s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:40:42 INFO    agent: #13 5.1s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:40:47 INFO    agent: #14 5.1s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:40:53 INFO    agent: #15 5.2s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:40:59 INFO    agent: #16 5.0s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:41:05 INFO    agent: #17 5.1s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:41:11 INFO    agent: #18 5.1s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:41:16 INFO    agent: #19 5.2s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:41:22 INFO    agent: #20 5.1s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:41:28 INFO    agent: #21 5.1s | DI_CHUYEN L(+0.4,+0.8) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | Đi theo điểm vàng trên minimap | thought: Đi theo điểm vàng trên minimap | plan: Đi theo điểm vàng trên minimap
+11:41:34 INFO    agent: Ctrl+C: thoát.
+11:41:34 INFO    agent: Đã reset tay cầm và dọn dẹp.
+11:41:54 INFO    agent: AI backend: Ollama model qwen2.5vl:3b
+11:41:54 INFO    agent: Đã tạo tay cầm Xbox 360 ảo.
+11:41:54 INFO    scrcpy: Dùng lại cửa sổ scrcpy có sẵn 'NTE_PHONE'.
+11:41:54 INFO    agent: Cửa sổ scrcpy sẵn sàng (hwnd=1966224).
+11:41:54 INFO    agent: F8 = bật/tắt agent, F9 = thoát. Mục tiêu: Theo điểm nhiệm vụ chính trên minimap và hoàn thành nhiệm vụ
+11:41:54 INFO    agent: Bắt đầu sau 5 giây (F9 để huỷ)...
+11:42:05 INFO    agent: #1 5.2s | DI_CHUYEN L(+0.0,+0.9) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Đi thẳng về phía trước
+11:42:11 INFO    agent: #2 5.0s | DI_CHUYEN L(+0.0,+0.9) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | Chấm vàng nằm thẳng phía trên | thought: Chấm vàng nằm thẳng phía trên | plan: Đi thẳng về phía trước
+11:42:16 INFO    agent: #3 5.0s | DI_CHUYEN L(+0.0,+0.9) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | Chấm vàng nằm thẳng phía trên | thought: Chấm vàng nằm thẳng phía trên | plan: Đi thẳng về phía trước
+11:42:22 INFO    agent: #4 4.9s | DI_CHUYEN L(+0.0,+0.9) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Đi thẳng về phía trước
+11:42:28 INFO    agent: #5 5.0s | DI_CHUYEN L(+0.0,+0.9) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | Chấm vàng nằm thẳng phía trên | thought: Chấm vàng nằm thẳng phía trên | plan: Đi thẳng về phía trước
+11:42:34 INFO    agent: #6 5.1s [KẸT] | DI_CHUYEN L(+0.0,+0.3) R(+0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Xoay camera phải rồi đi tiếp
+11:42:40 INFO    agent: #7 5.1s | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Xoay camera trái rồi đi tiếp
+11:42:45 INFO    agent: #8 5.0s | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Xoay camera trái rồi đi tiếp
+11:42:51 INFO    agent: #9 5.0s | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Xoay camera trái rồi đi tiếp
+11:42:56 INFO    agent: #10 5.1s | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Xoay camera trái rồi đi tiếp
+11:43:02 INFO    agent: #11 5.0s | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Xoay camera trái rồi đi tiếp
+11:43:08 INFO    agent: #12 5.2s | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Xoay camera trái rồi đi tiếp
+11:43:14 INFO    agent: #13 5.1s | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Xoay camera trái rồi đi tiếp
+11:43:19 INFO    agent: #14 5.1s | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Xoay camera trái rồi đi tiếp
+11:43:25 INFO    agent: #15 5.1s | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Xoay camera trái rồi đi tiếp
+11:43:31 INFO    agent: #16 5.2s | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Xoay camera trái rồi đi tiếp
+11:43:37 INFO    agent: #17 5.1s | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Xoay camera trái rồi đi tiếp
+11:43:42 INFO    agent: #18 5.2s | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Xoay camera trái rồi đi tiếp
+11:43:48 INFO    agent: #19 5.1s | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng ở phía trên | thought: Minimap có chấm vàng ở phía trên | plan: Xoay camera trái rồi đi tiếp
+11:43:54 INFO    agent: Ctrl+C: thoát.
+11:43:54 INFO    agent: Đã reset tay cầm và dọn dẹp.
+14:45:06 INFO    agent: AI backend: Ollama model qwen2.5vl:3b
+14:45:06 INFO    agent: Đã tạo tay cầm Xbox 360 ảo.
+14:45:06 INFO    scrcpy: Dùng lại cửa sổ scrcpy có sẵn 'NTE_PHONE'.
+14:45:06 INFO    agent: Cửa sổ scrcpy sẵn sàng (hwnd=1442678).
+14:45:06 INFO    agent: F8 = bật/tắt agent, F9 = thoát. Mục tiêu: Theo điểm nhiệm vụ chính trên minimap và hoàn thành nhiệm vụ
+14:45:06 INFO    agent: Bắt đầu sau 5 giây (F9 để huỷ)...
+14:45:26 INFO    agent: #1 14.8s | DI_CHUYEN L(+0.0,+0.9) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | Minimap có chấm vàng hướng về phía trước | thought: Minimap có chấm vàng hướng về phía trước | plan: Xoay camera về hướng chấm vàng và đi tiếp
+14:45:32 INFO    agent: #2 5.2s | DI_CHUYEN L(+0.0,+0.9) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | Chấm vàng hướng về phía trước | thought: Chấm vàng hướng về phía trước | plan: Xoay camera về hướng chấm vàng và đi tiếp
+14:45:38 INFO    agent: #3 5.0s | DI_CHUYEN L(+0.0,+0.9) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | Minimap có chấm vàng hướng về phía trước | thought: Minimap có chấm vàng hướng về phía trước | plan: Xoay camera về hướng chấm vàng và đi tiếp
+14:45:44 INFO    agent: #4 5.1s | DI_CHUYEN L(+0.0,+0.9) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | Minimap có chấm vàng hướng về phía trước | thought: Minimap có chấm vàng hướng về phía trước | plan: Xoay camera về hướng chấm vàng và đi tiếp
+14:45:50 INFO    agent: #5 4.9s | DI_CHUYEN L(+0.0,+0.9) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | Minimap có chấm vàng hướng về phía trước | thought: Minimap có chấm vàng hướng về phía trước | plan: Di thẳng về hướng chấm vàng
+14:45:56 INFO    agent: #6 5.0s [KẸT] | DI_CHUYEN L(+0.0,+0.3) R(+0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng hướng về phía trước | thought: Minimap có chấm vàng hướng về phía trước | plan: Xoay camera phải rồi đi tiếp
+14:46:01 INFO    agent: #7 5.1s | DI_CHUYEN L(+0.0,+0.3) R(+0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng hướng về phía trước | thought: Minimap có chấm vàng hướng về phía trước | plan: Xoay camera phải rồi đi tiếp
+14:46:07 INFO    agent: #8 5.1s | DI_CHUYEN L(+0.0,+0.9) R(+0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | Minimap có chấm vàng hướng về phía trước | thought: Minimap có chấm vàng hướng về phía trước | plan: Xoay camera phải rồi đi tiếp
+14:46:13 INFO    agent: #9 5.3s | DI_CHUYEN L(+0.0,+0.9) R(+0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | Minimap có chấm vàng hướng về phía trước | thought: Minimap có chấm vàng hướng về phía trước | plan: Di chuyển theo hướng chấm vàng
+14:46:19 INFO    agent: #10 5.3s | DI_CHUYEN L(+0.0,+0.3) R(+0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng hướng về phía trước | thought: Minimap có chấm vàng hướng về phía trước | plan: Di chuyển theo hướng chấm vàng
+14:46:25 INFO    agent: #11 5.1s | DI_CHUYEN L(+0.0,+0.3) R(+0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Minimap có chấm vàng hướng về phía trước | thought: Minimap có chấm vàng hướng về phía trước | plan: Di chuyển theo hướng chấm vàng
+14:46:31 INFO    agent: #12 5.2s | DI_CHUYEN L(+0.0,+0.9) R(+0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | Minimap có chấm vàng hướng về phía trước | thought: Minimap có chấm vàng hướng về phía trước | plan: Di chuyển theo hướng chấm vàng
+14:46:32 INFO    agent: Ctrl+C: thoát.
+14:46:32 INFO    agent: Đã reset tay cầm và dọn dẹp.
+15:02:47 INFO    agent: AI backend: Ollama model qwen2.5vl:3b
+15:02:47 INFO    agent: Đã tạo tay cầm Xbox 360 ảo.
+15:02:47 INFO    scrcpy: Dùng lại cửa sổ scrcpy có sẵn 'NTE_PHONE'.
+15:02:47 INFO    agent: Cửa sổ scrcpy sẵn sàng (hwnd=1442678).
+15:02:47 INFO    agent: F8 = bật/tắt agent, F9 = thoát. Mục tiêu: Theo điểm nhiệm vụ chính trên minimap và hoàn thành nhiệm vụ
+15:02:47 INFO    agent: Bắt đầu sau 5 giây (F9 để huỷ)...
+15:03:02 INFO    agent: #1 9.6s [ai] | MENU L(+0.0,+0.0) R(+0.0,+0.0) LT0.0 RT0.0 nút=A 0.3s | Minimap không hiển thị điểm nhiệm vụ | thought: Minimap không hiển thị điểm nhiệm vụ | plan: Bấm A để tiếp tục/xác nhận
+15:03:04 INFO    agent: Ctrl+C: thoát.
+15:03:04 INFO    agent: Đã reset tay cầm và dọn dẹp.
+15:04:36 INFO    agent: AI backend: Ollama model qwen2.5vl:3b
+15:04:36 INFO    agent: Đã tạo tay cầm Xbox 360 ảo.
+15:04:36 INFO    scrcpy: Dùng lại cửa sổ scrcpy có sẵn 'NTE_PHONE'.
+15:04:36 INFO    agent: Cửa sổ scrcpy sẵn sàng (hwnd=1442678).
+15:04:36 INFO    agent: F8 = bật/tắt agent, F9 = thoát. Mục tiêu: Theo điểm nhiệm vụ chính trên minimap và hoàn thành nhiệm vụ
+15:04:36 INFO    agent: Bắt đầu sau 5 giây (F9 để huỷ)...
+15:04:47 INFO    agent: #1 5.3s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 147° đích 84° lệch -63° | thought: nav nhìn 147° đích 84° lệch -63° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:47 INFO    agent: #2 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 145° đích 84° lệch -61° | thought: nav nhìn 145° đích 84° lệch -61° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:47 INFO    agent: #3 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.3s | nav nhìn 144° đích 117° lệch -27° | thought: nav nhìn 144° đích 117° lệch -27° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:48 INFO    agent: #4 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 147° đích 84° lệch -63° | thought: nav nhìn 147° đích 84° lệch -63° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:48 INFO    agent: #5 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | nav nhìn 140° đích 84° lệch -57° | thought: nav nhìn 140° đích 84° lệch -57° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:48 INFO    agent: #6 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | nav nhìn 139° đích 84° lệch -55° | thought: nav nhìn 139° đích 84° lệch -55° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:49 INFO    agent: #7 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 131° đích 85° lệch -46° | thought: nav nhìn 131° đích 85° lệch -46° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:49 INFO    agent: #8 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 130° đích 84° lệch -46° | thought: nav nhìn 130° đích 84° lệch -46° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:49 INFO    agent: #9 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | nav nhìn 122° đích 84° lệch -39° | thought: nav nhìn 122° đích 84° lệch -39° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:50 INFO    agent: #10 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | nav nhìn 121° đích 84° lệch -37° | thought: nav nhìn 121° đích 84° lệch -37° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:50 INFO    agent: #11 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | nav nhìn 120° đích 84° lệch -37° | thought: nav nhìn 120° đích 84° lệch -37° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:50 INFO    agent: #12 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | nav nhìn 120° đích 84° lệch -36° | thought: nav nhìn 120° đích 84° lệch -36° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:51 INFO    agent: #13 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | nav nhìn 122° đích 84° lệch -38° | thought: nav nhìn 122° đích 84° lệch -38° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:51 INFO    agent: #14 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | nav nhìn 142° đích 84° lệch -57° | thought: nav nhìn 142° đích 84° lệch -57° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:52 INFO    agent: #15 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 145° đích 84° lệch -61° | thought: nav nhìn 145° đích 84° lệch -61° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:52 INFO    agent: #16 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 142° đích 82° lệch -60° | thought: nav nhìn 142° đích 82° lệch -60° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:52 INFO    agent: #17 0.1s [nav] | DI_CHUYEN L(+0.0,+0.9) R(-0.3,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | nav nhìn 145° đích 129° lệch -15° | thought: nav nhìn 145° đích 129° lệch -15° | plan: đi thẳng tới điểm nhiệm vụ
+15:04:53 INFO    agent: #18 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 147° đích 84° lệch -62° | thought: nav nhìn 147° đích 84° lệch -62° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:53 INFO    agent: #19 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 147° đích 84° lệch -63° | thought: nav nhìn 147° đích 84° lệch -63° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:53 INFO    agent: #20 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 146° đích 85° lệch -61° | thought: nav nhìn 146° đích 85° lệch -61° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:54 INFO    agent: #21 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 144° đích 85° lệch -60° | thought: nav nhìn 144° đích 85° lệch -60° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:54 INFO    agent: #22 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 145° đích 85° lệch -60° | thought: nav nhìn 145° đích 85° lệch -60° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:54 INFO    agent: #23 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 129° đích 84° lệch -44° | thought: nav nhìn 129° đích 84° lệch -44° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:55 INFO    agent: #24 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 129° đích 85° lệch -44° | thought: nav nhìn 129° đích 85° lệch -44° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:55 INFO    agent: #25 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | nav nhìn 123° đích 84° lệch -39° | thought: nav nhìn 123° đích 84° lệch -39° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:55 INFO    agent: #26 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 133° đích 85° lệch -48° | thought: nav nhìn 133° đích 85° lệch -48° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:56 INFO    agent: #27 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 144° đích 84° lệch -59° | thought: nav nhìn 144° đích 84° lệch -59° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:56 INFO    agent: #28 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 151° đích 84° lệch -67° | thought: nav nhìn 151° đích 84° lệch -67° | plan: xoay camera về phía điểm nhiệm vụ
+15:04:56 INFO    agent: #29 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 152° đích 108° lệch -44° | thought: nav nhìn 152° đích 108° lệch -44° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:02 INFO    agent: #30 5.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 151° đích 85° lệch -66° | thought: nav nhìn 151° đích 85° lệch -66° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:02 INFO    agent: #31 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | nav nhìn 139° đích 85° lệch -55° | thought: nav nhìn 139° đích 85° lệch -55° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:03 INFO    agent: #32 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 132° đích 84° lệch -48° | thought: nav nhìn 132° đích 84° lệch -48° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:03 INFO    agent: #33 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 131° đích 85° lệch -47° | thought: nav nhìn 131° đích 85° lệch -47° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:03 INFO    agent: #34 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | nav nhìn 123° đích 84° lệch -39° | thought: nav nhìn 123° đích 84° lệch -39° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:04 INFO    agent: #35 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 134° đích 84° lệch -49° | thought: nav nhìn 134° đích 84° lệch -49° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:04 INFO    agent: #36 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 150° đích 85° lệch -65° | thought: nav nhìn 150° đích 85° lệch -65° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:04 INFO    agent: #37 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 147° đích 83° lệch -64° | thought: nav nhìn 147° đích 83° lệch -64° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:05 INFO    agent: #38 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 152° đích 84° lệch -68° | thought: nav nhìn 152° đích 84° lệch -68° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:05 INFO    agent: #39 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 152° đích 84° lệch -68° | thought: nav nhìn 152° đích 84° lệch -68° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:05 INFO    agent: #40 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 152° đích 85° lệch -68° | thought: nav nhìn 152° đích 85° lệch -68° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:06 INFO    agent: #41 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 150° đích 85° lệch -66° | thought: nav nhìn 150° đích 85° lệch -66° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:06 INFO    agent: #42 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 151° đích 84° lệch -67° | thought: nav nhìn 151° đích 84° lệch -67° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:06 INFO    agent: #43 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 152° đích 84° lệch -67° | thought: nav nhìn 152° đích 84° lệch -67° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:07 INFO    agent: #44 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 151° đích 84° lệch -67° | thought: nav nhìn 151° đích 84° lệch -67° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:07 INFO    agent: #45 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 150° đích 84° lệch -66° | thought: nav nhìn 150° đích 84° lệch -66° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:07 INFO    agent: #46 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 152° đích 84° lệch -68° | thought: nav nhìn 152° đích 84° lệch -68° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:08 INFO    agent: #47 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 151° đích 84° lệch -67° | thought: nav nhìn 151° đích 84° lệch -67° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:08 INFO    agent: #48 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 151° đích 107° lệch -44° | thought: nav nhìn 151° đích 107° lệch -44° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:08 INFO    agent: #49 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 152° đích 84° lệch -68° | thought: nav nhìn 152° đích 84° lệch -68° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:09 INFO    agent: #50 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | nav nhìn 139° đích 84° lệch -55° | thought: nav nhìn 139° đích 84° lệch -55° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:09 INFO    agent: #51 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | nav nhìn 135° đích 84° lệch -50° | thought: nav nhìn 135° đích 84° lệch -50° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:09 INFO    agent: #52 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 128° đích 84° lệch -44° | thought: nav nhìn 128° đích 84° lệch -44° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:10 INFO    agent: #53 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 125° đích 84° lệch -41° | thought: nav nhìn 125° đích 84° lệch -41° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:10 INFO    agent: #54 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | nav nhìn 118° đích 83° lệch -35° | thought: nav nhìn 118° đích 83° lệch -35° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:10 INFO    agent: #55 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | nav nhìn 143° đích 84° lệch -58° | thought: nav nhìn 143° đích 84° lệch -58° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:11 INFO    agent: #56 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 151° đích 85° lệch -66° | thought: nav nhìn 151° đích 85° lệch -66° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:11 INFO    agent: #57 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 155° đích 84° lệch -71° | thought: nav nhìn 155° đích 84° lệch -71° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:12 INFO    agent: #58 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 151° đích 84° lệch -67° | thought: nav nhìn 151° đích 84° lệch -67° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:17 INFO    agent: #59 5.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 151° đích 84° lệch -67° | thought: nav nhìn 151° đích 84° lệch -67° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:17 INFO    agent: #60 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 155° đích 84° lệch -71° | thought: nav nhìn 155° đích 84° lệch -71° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:18 INFO    agent: #61 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 155° đích 84° lệch -71° | thought: nav nhìn 155° đích 84° lệch -71° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:18 INFO    agent: #62 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 153° đích 84° lệch -69° | thought: nav nhìn 153° đích 84° lệch -69° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:18 INFO    agent: #63 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 154° đích 84° lệch -70° | thought: nav nhìn 154° đích 84° lệch -70° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:19 INFO    agent: #64 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 152° đích 84° lệch -68° | thought: nav nhìn 152° đích 84° lệch -68° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:19 INFO    agent: #65 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 152° đích 84° lệch -68° | thought: nav nhìn 152° đích 84° lệch -68° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:19 INFO    agent: #66 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 151° đích 84° lệch -67° | thought: nav nhìn 151° đích 84° lệch -67° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:20 INFO    agent: #67 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 154° đích 108° lệch -45° | thought: nav nhìn 154° đích 108° lệch -45° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:20 INFO    agent: #68 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 154° đích 84° lệch -70° | thought: nav nhìn 154° đích 84° lệch -70° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:20 INFO    agent: #69 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 148° đích 84° lệch -64° | thought: nav nhìn 148° đích 84° lệch -64° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:21 INFO    agent: #70 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 143° đích 84° lệch -59° | thought: nav nhìn 143° đích 84° lệch -59° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:21 INFO    agent: #71 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | nav nhìn 136° đích 84° lệch -53° | thought: nav nhìn 136° đích 84° lệch -53° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:21 INFO    agent: #72 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 130° đích 84° lệch -46° | thought: nav nhìn 130° đích 84° lệch -46° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:22 INFO    agent: #73 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 129° đích 83° lệch -46° | thought: nav nhìn 129° đích 83° lệch -46° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:22 INFO    agent: #74 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | nav nhìn 121° đích 83° lệch -38° | thought: nav nhìn 121° đích 83° lệch -38° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:22 INFO    agent: #75 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 134° đích 87° lệch -47° | thought: nav nhìn 134° đích 87° lệch -47° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:23 INFO    agent: #76 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 148° đích 84° lệch -64° | thought: nav nhìn 148° đích 84° lệch -64° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:23 INFO    agent: #77 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 150° đích 83° lệch -66° | thought: nav nhìn 150° đích 83° lệch -66° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:23 INFO    agent: #78 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 153° đích 107° lệch -47° | thought: nav nhìn 153° đích 107° lệch -47° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:24 INFO    agent: #79 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 152° đích 84° lệch -68° | thought: nav nhìn 152° đích 84° lệch -68° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:24 INFO    agent: #80 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | nav nhìn 138° đích 83° lệch -55° | thought: nav nhìn 138° đích 83° lệch -55° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:24 INFO    agent: #81 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.6s | nav nhìn 138° đích 83° lệch -54° | thought: nav nhìn 138° đích 83° lệch -54° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:25 INFO    agent: #82 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 127° đích 83° lệch -44° | thought: nav nhìn 127° đích 83° lệch -44° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:25 INFO    agent: #83 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | nav nhìn 122° đích 83° lệch -39° | thought: nav nhìn 122° đích 83° lệch -39° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:26 INFO    agent: #84 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | nav nhìn 118° đích 83° lệch -35° | thought: nav nhìn 118° đích 83° lệch -35° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:26 INFO    agent: #85 0.1s [nav] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.5s | nav nhìn 126° đích 83° lệch -42° | thought: nav nhìn 126° đích 83° lệch -42° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:26 INFO    agent: #86 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 148° đích 84° lệch -64° | thought: nav nhìn 148° đích 84° lệch -64° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:27 INFO    agent: #87 0.1s [nav] | DI_CHUYEN L(+0.0,+0.0) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.7s | nav nhìn 149° đích 84° lệch -66° | thought: nav nhìn 149° đích 84° lệch -66° | plan: xoay camera về phía điểm nhiệm vụ
+15:05:32 INFO    agent: Ctrl+C: thoát.
+15:05:32 INFO    agent: Đã reset tay cầm và dọn dẹp.
+15:07:46 INFO    agent: AI backend: Ollama model qwen2.5vl:3b
+15:07:46 INFO    agent: Đã tạo tay cầm Xbox 360 ảo.
+15:07:46 INFO    scrcpy: Dùng lại cửa sổ scrcpy có sẵn 'NTE_PHONE'.
+15:07:46 INFO    agent: Cửa sổ scrcpy sẵn sàng (hwnd=1442678).
+15:07:46 INFO    agent: F8 = bật/tắt agent, F9 = thoát. Mục tiêu: Theo điểm nhiệm vụ chính trên minimap và hoàn thành nhiệm vụ
+15:07:46 INFO    agent: Bắt đầu sau 5 giây (F9 để huỷ)...
+15:07:51 INFO    agent: Bám minimap: USE_NAV=True, NAV_MODE=stick
+15:07:56 INFO    agent: #1 5.0s [ai] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Chấm vàng nằm phía trên và trái minimap | thought: Chấm vàng nằm phía trên và trái minimap | plan: Xoay camera trái rồi đi tiếp
+15:08:02 INFO    agent: #2 5.0s [ai] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Chấm vàng nằm phía trên và trái minimap | thought: Chấm vàng nằm phía trên và trái minimap | plan: Xoay camera trái rồi đi tiếp
+15:08:07 INFO    agent: #3 5.1s [ai] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Chấm vàng nằm phía trên và trái minimap | thought: Chấm vàng nằm phía trên và trái minimap | plan: Xoay camera trái rồi đi tiếp
+15:08:13 INFO    agent: #4 5.2s [ai] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Chấm vàng nằm phía trên và trái minimap | thought: Chấm vàng nằm phía trên và trái minimap | plan: Xoay camera trái rồi đi tiếp
+15:08:18 INFO    agent: #5 5.1s [ai] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Chấm vàng nằm phía trên và trái minimap | thought: Chấm vàng nằm phía trên và trái minimap | plan: Xoay camera trái rồi đi tiếp
+15:08:23 INFO    agent: #6 5.1s [ai] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Chấm vàng nằm phía trên và trái minimap | thought: Chấm vàng nằm phía trên và trái minimap | plan: Xoay camera trái rồi đi tiếp
+15:08:29 INFO    agent: #7 5.2s [ai] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Chấm vàng nằm phía trên và trái minimap | thought: Chấm vàng nằm phía trên và trái minimap | plan: Xoay camera trái rồi đi tiếp
+15:08:34 INFO    agent: #8 5.2s [ai] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Chấm vàng nằm phía trên và trái minimap | thought: Chấm vàng nằm phía trên và trái minimap | plan: Xoay camera trái rồi đi tiếp
+15:08:39 INFO    agent: #9 5.2s [ai] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Chấm vàng nằm phía trên và trái minimap | thought: Chấm vàng nằm phía trên và trái minimap | plan: Xoay camera trái rồi đi tiếp
+15:08:45 INFO    agent: #10 5.2s [ai] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Chấm vàng nằm phía trên và trái minimap | thought: Chấm vàng nằm phía trên và trái minimap | plan: Xoay camera trái rồi đi tiếp
+15:08:45 INFO    agent: #11 0.1s [nav] | DI_CHUYEN L(+0.7,+0.6) R(+0.0,+0.0) LT0.0 RT0.0 nút=NONE 0.8s | nav nhìn 153° đích 204° lệch +51° | thought: nav nhìn 153° đích 204° lệch +51° | plan: đi về phía điểm nhiệm vụ bằng cần trái
+15:08:50 INFO    agent: #12 5.0s [ai] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Chấm vàng nằm phía trên và trái minimap | thought: Chấm vàng nằm phía trên và trái minimap | plan: Xoay camera trái rồi đi tiếp
+15:08:56 INFO    agent: #13 5.1s [ai] | DI_CHUYEN L(+0.0,+0.3) R(-0.6,+0.0) LT0.0 RT0.0 nút=NONE 0.4s | Chấm vàng nằm phía trên và trái minimap | thought: Chấm vàng nằm phía trên và trái minimap | plan: Xoay camera trái rồi đi tiếp
+15:08:58 INFO    agent: Ctrl+C: thoát.
+15:08:58 INFO    agent: Đã reset tay cầm và dọn dẹp.

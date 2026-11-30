@@ -1,0 +1,21 @@
+{
+  "beat": 11,
+  "latency_s": 0.11,
+  "stuck": false,
+  "source": "nav",
+  "minimap": "nhìn 153° đích 204° lệch +51°",
+  "plan_in": "Xoay camera trái rồi đi tiếp",
+  "action": {
+    "state": "DI_CHUYEN",
+    "thought": "nav nhìn 153° đích 204° lệch +51°",
+    "plan": "đi về phía điểm nhiệm vụ bằng cần trái",
+    "left_x": 0.701698784960971,
+    "left_y": 0.5635768050446158,
+    "right_x": 0.0,
+    "right_y": 0.0,
+    "left_trigger": 0.0,
+    "right_trigger": 0.0,
+    "button": "NONE",
+    "duration": 0.8
+  }
+}
